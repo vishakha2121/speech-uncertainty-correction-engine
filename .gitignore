@@ -53131,14 +53131,3 @@ backend/uploads/*
 *.m4a
 *.flac
 *.ogg
-*.webm
-
-# ==========================================
-# NODE / FRONTEND (React + Vite)
-# ==========================================
-frontend/node_modules/
-frontend/dist/
-frontend/dist-ssr/
-frontend/.vite/
-node_modules/
-npm-debug.log*
