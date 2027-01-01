@@ -51628,27 +51628,3 @@ pnpm-debug.log*
 # ==========================================
 .vscode/
 .idea/
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
-*.log
-logs/
-# ==========================================
-# PYTHON / BACKEND (FastAPI)
-# ==========================================
-backend/venv/
-backend/.venv/
-backend/__pycache__/
-backend/**/__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
