@@ -52808,37 +52808,3 @@ backend/uploads/*
 !backend/uploads/.gitkeep
 *.wav
 *.mp3
-*.m4a
-*.flac
-*.ogg
-*.webm
-
-# ==========================================
-# NODE / FRONTEND (React + Vite)
-# ==========================================
-frontend/node_modules/
-frontend/dist/
-frontend/dist-ssr/
-frontend/.vite/
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-.pnpm-store/
-
-# ==========================================
-# IDE / OS / LOGS
-# ==========================================
-.vscode/
-.idea/
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
-*.log
-logs/
-# ==========================================
-# PYTHON / BACKEND (FastAPI)
-# ==========================================
-backend/venv/
