@@ -51381,28 +51381,3 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
-.pnpm-store/
-
-# ==========================================
-# IDE / OS / LOGS
-# ==========================================
-.vscode/
-.idea/
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
-*.log
-logs/
-# ==========================================
-# PYTHON / BACKEND (FastAPI)
-# ==========================================
-backend/venv/
-backend/.venv/
-backend/__pycache__/
-backend/**/__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
