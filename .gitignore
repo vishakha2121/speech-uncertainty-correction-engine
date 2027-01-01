@@ -51891,37 +51891,3 @@ develop-eggs/
 dist/
 downloads/
 eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# Environment Variables (API Keys - NEVER UPLOAD)
-.env
-backend/.env
-*.env
-!.env.example
-
-# ==========================================
-# DATABASE (SQLite)
-# ==========================================
-*.db
-*.sqlite
-*.sqlite3
-backend/data/*.db
-backend/data/*.sqlite3
-
-# ==========================================
-# UPLOADS & AUDIO FILES
-# ==========================================
-backend/uploads/*
-!backend/uploads/.gitkeep
-*.wav
-*.mp3
-*.m4a
